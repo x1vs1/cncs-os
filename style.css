@@ -1,0 +1,39 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+body{background:#0f1115;color:#e8e8e8;overflow-x:hidden}
+a{color:#00d4ff;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px 32px;background:rgba(15,17,21,.85);backdrop-filter:blur(12px);border-bottom:1px solid #222;z-index:100}
+.logo{font-size:20px}.logo span{background:#00d4ff;color:#000;padding:2px 8px;border-radius:20px;font-size:12px;margin-left:6px}
+.nav nav{display:flex;gap:28px}.nav nav a{color:#ccc;font-weight:500}.nav nav a:hover{color:#fff}
+.signin-btn{background:#fff;color:#000;border:0;padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;transition:.2s}
+.signin-btn:hover{transform:scale(1.05);background:#00d4ff}
+.hero{padding:150px 32px 60px;text-align:center;background:radial-gradient(600px 300px at 50% 0%,#00d4ff22,transparent)}
+.hero-badge{background:#1a1d24;border:1px solid #333;padding:8px 16px;border-radius:999px;display:inline-block;font-size:13px;color:#00d4ff}
+.hero h1{font-size:64px;line-height:1.05;margin:24px 0}.hero h1 span{color:#00d4ff}
+.hero p{color:#aaa;max-width:600px;margin:0 auto 28px;font-size:18px}
+.btn-primary{background:#00d4ff;color:#000;padding:14px 28px;border-radius:999px;font-weight:700;display:inline-block}
+.btn-ghost{border:1px solid #333;padding:14px 28px;border-radius:999px;color:#fff;margin-left:12px;display:inline-block}
+.stats{display:flex;justify-content:center;gap:40px;margin-top:50px;flex-wrap:wrap}.stats div{display:flex;flex-direction:column}.stats b{font-size:22px}.stats span{color:#888;font-size:13px}
+.section{padding:80px 32px;max-width:1100px;margin:0 auto}.section h2{font-size:36px;text-align:center}.sub{text-align:center;color:#888;margin:10px 0 40px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#1a1d24;border:1px solid #2a2d35;border-radius:20px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px);border-color:#00d4ff}
+.card.active{border-color:#00d4ff;background:#1a2330}
+.card .icon{font-size:32px}.card h3{margin:12px 0 8px}.card p{color:#999;font-size:14px;line-height:1.5}.tag{background:#00d4ff;color:#000;font-size:11px;padding:3px 8px;border-radius:20px;display:inline-block;margin:10px 0;font-weight:700}
+.size{margin:12px 0!important;color:#666!important}
+.card button{width:100%;padding:12px;border:0;border-radius:12px;background:#00d4ff;font-weight:700;cursor:pointer}.card button.ghost{background:#2a2d35;color:#fff}
+.dark{background:#14161b;border-radius:24px}.timeline{display:flex;gap:16px;margin-top:30px}.ver{flex:1;background:#1a1d24;padding:20px;border-radius:16px;border:1px solid #2a2d35}.ver b{color:#00d4ff}
+.steps{display:flex;gap:16px;margin-top:30px;text-align:center}.steps div{flex:1;background:#1a1d24;padding:24px;border-radius:16px}.steps b{font-size:28px;color:#00d4ff}
+footer{text-align:center;padding:30px;color:#666;font-size:14px;border-top:1px solid #222}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:200;align-items:center;justify-content:center}
+.modal.show{display:flex}
+.modal-box{background:#1a1d24;width:400px;max-width:90%;padding:28px;border-radius:20px;border:1px solid #333;position:relative;text-align:center}
+.close{position:absolute;right:16px;top:12px;font-size:24px;cursor:pointer}
+.modal-box h2{margin-bottom:6px}.modal-box p{color:#888;font-size:14px;margin-bottom:18px}
+.login-google,.login-github,.login-email{width:100%;padding:13px;border-radius:12px;border:1px solid #333;margin-bottom:10px;cursor:pointer;font-weight:600}
+.login-google{background:#fff}.login-github{background:#000;color:#fff}.login-email{background:#00d4ff;border:0}
+.or{margin:12px 0;color:#666;font-size:13px}
+.modal-box input{width:100%;padding:12px;border-radius:12px;border:1px solid #333;background:#0f1115;color:#fff;margin-bottom:10px}
+.small{font-size:12px!important;margin-top:10px!important}
+@media(max-width:800px){.cards,.timeline,.steps{flex-direction:column}.hero h1{font-size:40px}.nav nav{display:none}}
+html{scroll-padding-top:90px}
+section{scroll-margin-top:90px}
+.login-google,.login-github{display:flex;align-items:center;justify-content:center;gap:10px}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CNCS-OS - Free CNC Operating System for Raspberry Pi 5</title>
+<meta name="description" content="CNCS-OS is a free, lightweight, fast open source OS for CNC machines. For Raspberry Pi 5, ARM64 and x86. Download v1.0 now.">
+<meta name="keywords" content="CNCS-OS, CNC OS, Raspberry Pi CNC, CNC-SAH, free CNC system">
+<meta property="og:title" content="CNCS-OS - Your CNC. Your System.">
+<meta property="og:description" content="Lightweight, fast and professional OS for CNC machines. 100% Free.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="logo">⚙️ <b>CNCS-OS</b> <span>v1.0</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#download">Download</a>
+    <a href="#versions">Versions</a>
+    <a href="#install">Install</a>
+  </nav>
+  <button class="signin-btn" onclick="openLogin()">Sign In</button>
+</header>
+<section id="home" class="hero">
+  <div class="hero-badge">● CNC-SAH MODUL 1.0 • RASPBERRY PI 5 • ARM64</div>
+  <h1>CNCS-OS <span>Your CNC.<br>Your System.</span></h1>
+  <p>Lightweight, fast and professional OS for CNC machines. Built for makers, workshops and industry.</p>
+  <div class="hero-btns">
+    <a href="#download" class="btn-primary">⬇ Download v1.0</a>
+    <a href="#install" class="btn-ghost">How to Install →</a>
+  </div>
+  <div class="stats">
+    <div><b>~120 MB</b><span>Image Size</span></div>
+    <div><b>&lt; 8s</b><span>Boot Time</span></div>
+    <div><b>ARM64 + x86</b><span>Architectures</span></div>
+    <div><b>100% Free</b><span>Open Source</span></div>
+  </div>
+</section>
+<section id="download" class="section">
+  <h2>Choose Your Version</h2>
+  <p class="sub">Pick your device, download, flash and boot.</p>
+  <div class="cards">
+    <div class="card active"><div class="icon">🍓</div><h3>Raspberry Pi 5</h3><p>Official image. Best performance.</p><span class="tag">RECOMMENDED</span><p class="size">sdcard.img • 246 MB</p><button>Download Pi 5</button></div>
+    <div class="card"><div class="icon">💻</div><h3>PC x86_64</h3><p>For laptop & desktop. Boot from USB.</p><p class="size">ISO • Coming Soon</p><button class="ghost">Soon</button></div>
+    <div class="card"><div class="icon">🖥️</div><h3>Virtual Machine</h3><p>Try in VirtualBox / VMware.</p><p class="size">OVA • Coming Soon</p><button class="ghost">Soon</button></div>
+    <div class="card"><div class="icon">🧪</div><h3>QEMU</h3><p>Fast test, no hardware needed.</p><p class="size">QEMU Image • Coming Soon</p><button class="ghost">Soon</button></div>
+  </div>
+</section>
+<section id="versions" class="section dark">
+  <h2>Versions & Updates</h2>
+  <div class="timeline">
+    <div class="ver"><b>v1.0 - NOW</b><p>First boot, BusyBox, Python3, Linux Kernel 6.x, CNC Core</p></div>
+    <div class="ver"><b>v1.1 - NEXT</b><p>Splash Logo, GUI Dashboard, File Manager, Web Control</p></div>
+    <div class="ver"><b>v1.2 - FUTURE</b><p>WiFi Control, G-Code Cloud, Multi-Machine</p></div>
+  </div>
+</section>
+<section id="install" class="section">
+  <h2>How to Install in 3 Steps</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Download</h3><p>Choose Pi 5 image above</p></div>
+    <div><b>2</b><h3>Flash</h3><p>Use Raspberry Pi Imager to SD Card</p></div>
+    <div><b>3</b><h3>Boot</h3><p>Insert SD, power on, login: root</p></div>
+  </div>
+</section>
+<footer>© 2026 CNCS-OS • CNC-SAH • Built by Sohail Moussaire</footer>
+<div id="loginModal" class="modal">
+  <div class="modal-box">
+    <span class="close" onclick="closeLogin()">×</span>
+    <h2>Welcome to CNCS-OS</h2>
+    <p>Sign in to download & track updates</p>
+    <button class="login-google"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3l5.7-5.7C34.5 6.1 29.5 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 18.9 12 24 12c3.1 0 5.9 1.2 8 3l5.7-5.7C34.5 6.1 29.5 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.4 0 10.3-2 14-5.4l-6.5-5.5C29.5 34.6 26.9 35.5 24 36c-5.1 0-9.4-3.3-10.9-8l-6.5 5C9.8 39.6 16.3 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.4 4.1-4.8 5.1l6.5 5.5C39.2 35.4 44 30.4 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg> Continue with Google</button>
+    <button class="login-github"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg> Continue with GitHub</button>
+    <div class="or">or with email</div>
+    <input type="email" placeholder="Email address">
+    <input type="password" placeholder="Password">
+    <button class="login-email">Sign In with Email</button>
+    <p class="small">No account? <a href="#">Create account</a></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

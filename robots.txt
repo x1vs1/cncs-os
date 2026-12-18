@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cncs-os.github.io/sitemap.xml
